@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="robots" content="noindex, nofollow">
+
+	<link rel="stylesheet/less" type="text/css" href="less/main.less" />
+
+	<script src="js/index.js" type="text/javascript"></script>
+	<script src="js/less.js" type="text/javascript"></script>
+
+	<script>
+        var sStatic = "../", // pak změnit na "/static/"
+            pathname = location.pathname,
+            staticPathname = pathname.substring(0, pathname.indexOf(sStatic)) + sStatic;    //najdi spravnou cestu v instalaci (/py/static/)
+            
+        less.modifyVars({
+            "@BRAND": brand,
+            "@RESOLUTION": Math.floor(res.replace ( /[^\d.]/g, '' )),
+            "@STYLE": res,
+            "@PLATFORM": "pc",
+            "@STATIC_PATH": "'" + staticPathname + "'",
+            "@STATIC_PREVIEW": "true"
+        });
+    </script>
+
+	<title>Hotel detail</title>
+</head>
+
+<body class="hotel-services">
+	<div class="hybrid-scale">
+		<div id="zpravy" class="main-wrapper">
+
+			<div class="poster poster--bg">
+				<img class="poster__image" src="images/hotel/masaz.jpg" />
+			</div>
+
+			<div class="logo_shadow"></div>
+			<div class="logo"></div>
+
+			<div class="message_body">
+				<div class="title">Masáže</div>
+				<div class="message_body_inner">
+					<div class="short_text">
+						Vstupte do světa hluboké relaxace. Naše masáže harmonizují tělo i mysl a přinášejí skutečnou obnovu.
+					</div>
+					<div class="main_text">
+						<h2>Klasická relaxační masáž</h2>
+						<p>
+							Uvolnění napětí, zlepšení cirkulace, hluboká relaxace.<br/>
+							<strong>60 min · 1 590 Kč</strong>
+						</p>
+						<h2>Hluboká svalová masáž</h2>
+						<p>
+							Intenzivní technika zaměřená na přetížené svalové skupiny.<br/>
+							<strong>60 min · 1 790 Kč</strong>
+						</p>
+						<h2>Aroma masáž</h2>
+						<p>
+							Esenciální oleje dle vašeho výběru.<br/>
+							<strong>75 min · 1 990 Kč</strong>
+						</p>
+						<h2>Masáž zad a šíje</h2>
+						<p>
+							Ideální po pracovním dni.<br/>
+							<strong>30 min · 990 Kč</strong>
+						</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="actions">
+				<a class="actions__item actions__item--main focus"><span class="btn-label">Rezervovat</span></a>
+				<a class="actions__item">/ <span class="btn-label">Zavřít</span></a>
+			</div>
+
+			<div class="navigation-arrow navigation-arrow--top" title="Předchozí kanály"><span class="arrow">Q</span></div>
+			<div class="navigation-arrow navigation-arrow--bottom" title="Další kanály"><span class="arrow">R</span></div>
+
+		</div>
+	</div>
+</body>
+
+</html> 

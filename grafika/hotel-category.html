@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="robots" content="noindex, nofollow">
+
+	<link rel="stylesheet/less" type="text/css" href="less/main.less" />
+
+	<script src="js/index.js" type="text/javascript"></script>
+	<script src="js/less.js" type="text/javascript"></script>
+
+	<script>
+        var sStatic = "../", // pak změnit na "/static/"
+            pathname = location.pathname,
+            staticPathname = pathname.substring(0, pathname.indexOf(sStatic)) + sStatic;    //najdi spravnou cestu v instalaci (/py/static/)
+            
+        less.modifyVars({
+            "@BRAND": brand,
+            "@RESOLUTION": Math.floor(res.replace ( /[^\d.]/g, '' )),
+            "@STYLE": res,
+            "@PLATFORM": "pc",
+            "@STATIC_PATH": "'" + staticPathname + "'",
+            "@STATIC_PREVIEW": "true"
+        });
+    </script>
+
+	<title>Hotel category</title>
+</head>
+
+<body class="hotel-services">
+	<div class="hybrid-scale">
+		<div id="small_detail" class="main-wrapper focused-carousel">
+
+			<div class="poster poster--bg">
+				<img class="poster__image" src="images/hotel/masaz.jpg" />
+			</div>
+
+			<div class="title">Masáže</div>
+
+			<div class="logo_shadow"></div>
+			<div class="logo"></div>
+
+			<div class="main_content">
+				<div class="small_detail_text">
+					Vstupte do světa hluboké relaxace. Naše masáže harmonizují tělo i mysl a přinášejí skutečnou obnovu.
+				</div>
+			</div>
+
+			<div class="carousel carousel--wide focused">
+				<div class="carousel__title">Wellnes & Spa</div>
+				<div class="carousel-inner carousel-inner--start">
+					<div class="carousel__item focus">
+						<div class="poster">
+							<img class="poster__image" src="images/hotel/masaz.jpg" />
+						</div>
+						<div class="name_box">
+							<div class="show_name">Masáže</div>
+						</div>
+					</div>
+					<div class="carousel__item">
+						<div class="poster">
+							<img class="poster__image" src="images/hotel/beauty.jpg" />
+						</div>
+						<div class="name_box">
+							<div class="show_name">Beauty & Face</div>
+						</div>
+					</div>
+					<div class="carousel__item">
+						<div class="poster">
+							<img class="poster__image" src="images/hotel/sauna.jpg" />
+						</div>
+						<div class="name_box">
+							<div class="show_name">Sauna & Relax zóna</div>
+						</div>
+					</div>
+					<div class="carousel__item">
+						<div class="poster">
+							<img class="poster__image" src="images/hotel/procedury.jpg" />
+						</div>
+						<div class="name_box">
+							<div class="show_name">Tělové procedury</div>
+						</div>
+					</div>
+				</div>
+				<div class="navigation-arrow carousel-arrow navigation-arrow--right" title="Další pořady"><span class="arrow">T</span></div>
+			</div>
+
+		</div>
+	</div>
+</body>
+
+</html> 

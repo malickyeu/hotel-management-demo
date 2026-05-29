@@ -1,0 +1,13 @@
+.git
+node_modules
+vendor
+public/build
+public/hot
+storage/app/public/rooms
+storage/app/public/services
+storage/app/public/service-categories
+storage/app/public/menu
+storage/app/public/backgrounds
+storage/app/public/hotel
+storage/logs/*.log
+.env
